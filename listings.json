@@ -1,6 +1,6 @@
 {
  "source": "GAYRA — citizenship-eligible property in Istanbul",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "currency": "USD",
  "contact_whatsapp": "+90 545 830 93 22",
  "listings": [
@@ -92,6 +92,38 @@
     "https://gayra.com.tr/img/sisli-office-29th-floor-bosphorus-view-07.jpg",
     "https://gayra.com.tr/img/sisli-office-29th-floor-bosphorus-view-08.jpg",
     "https://gayra.com.tr/img/sisli-office-29th-floor-bosphorus-view-09.jpg"
+   ]
+  },
+  {
+   "id": "GY-109",
+   "title": "Seyrantepe 1+1 on the 32nd floor of a landmark residence tower, tenanted",
+   "url": "https://gayra.com.tr/properties/seyrantepe-1-plus-1-32nd-floor-tenanted",
+   "type": "Apartment",
+   "layout": "1+1 (one bedroom + living room)",
+   "gross_area_sqm": 98,
+   "net_area_sqm": 63,
+   "floor": "32nd floor",
+   "location": "Seyrantepe, Sarıyer, Istanbul, Türkiye",
+   "price_usd": 455000,
+   "monthly_rent_try": 80000,
+   "monthly_rent_usd": 1570,
+   "rent_basis": "current lease; tenant has paid 12 months' rent in advance",
+   "gross_yield_pct": 4.14,
+   "estimated_all_in_cost_usd": 475200,
+   "title_status": "Ready title deed · tenanted",
+   "citizenship_route": "qualifies on its own (USD 400,000+)",
+   "summary": "High-floor one-bedroom with curved floor-to-ceiling glazing and an open city view, let with twelve months’ rent paid in advance.",
+   "images": [
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-01.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-02.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-03.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-04.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-05.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-06.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-07.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-08.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-09.jpg",
+    "https://gayra.com.tr/img/seyrantepe-1-plus-1-32nd-floor-tenanted-10.jpg"
    ]
   },
   {
